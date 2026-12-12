@@ -1,49 +1,52 @@
-    1  sudo apt update
-    2  sudo apt install --reinstall gnome-terminal
-    3  clear
-    4  subo reboot
-    5  sudo reboot
-    6  gnome-terminal
-    7  echo $?
-    8  df -h
-    9  dconf reset -f /org/gnome/terminal/
-   10  systemctl --user restart dbus
-   11  clear
-   12  gnome --terminal --verbose
-   13  gnome-terminal --verbose
-   14  sudo apt install --reinstall gnome-terminal gnome-terminal-data -y
-   15  systemctl --user restart dbus.service
-   16  sudo reboot
-   17  mkdir -p ~/final_fm
-   18  cd ~/final_fm
-   19  touch passport.txt
-   20  echo "god: $(whoami)"
-   21  echo "whitecrown: $(hostname)"
-   22  echo "oc"$(grap pretty_name /etc/os-release)"
-echo "oc:$(grap pretty_name /etc/os-release)"
-echo "oc:$(grap pretty_name /etc/os-release)"
-echo "
-   23  clear
-   24  cd
-   25  clear
-   26  { echo "user: $(whoami)"; echo "PCname: $(hostname)"; echo "oc:$(grep pretty_name /etc/os-release)"; echo "yadro: $(uname -r)"; echo "Cpu: $(nproc)"; echo "ram: $(free -h | awk '/Mem:/ {print $2}')"; echo "disk:"; lsblk; echo "ip: $(hostname -I)"; echo "date and time: $(date)"; }>passport.txt
-   27  cat passport.txt 
-   28  df -h>>pasport.txt
-   29  uptime>>passport.txt 
-   30  ps aux>>passport.txt
-   31  history -a
-   32  cp ~/bash_history ~/final_fm/history.txt
-   33  cp ~/.bash_history ~/final_fm/history.txt
-   34  ls -l ~/final_fm/
-   35  cat passport.txt 
-   36  cat passport.txt
-   37  clear
-   38  cat passport.txt 
-   39  clear
-   40  mkdir ~/final_fm/
-   41  mkdir ~/final_fm
-   42  cd ~/final_fm/
-   43  ls ~/final_fm/
-   44  cat passport.txt 
-   45  history -a
-   46  history > ~/final_fm/history.txt
+uname -a
+df -h
+lsblk
+free -h
+nproc
+lscpu
+hostname
+ whoami
+  sudo apt update
+    sudo apt install --reinstall gnome-terminal
+     clear
+  subo reboot
+      sudo reboot
+     gnome-terminal
+      echo $?
+     df -h
+      dconf reset -f /org/gnome/terminal/
+    systemctl --user restart dbus
+    clear
+     gnome --terminal --verbose
+     gnome-terminal --verbose
+    sudo apt install --reinstall gnome-terminal gnome-terminal-data -y
+     systemctl --user restart dbus.service
+    sudo reboot
+    mkdir -p ~/final_fm
+    cd ~/final_fm
+    touch passport.txt
+    
+    clear
+     cd
+     clear
+    { echo "user: $(whoami)"; echo "PCname: $(hostname)"; echo "oc:$(grep pretty_name /etc/os-release)"; echo "yadro: $(uname -r)"; echo "Cpu: $(nproc)"; echo "ram: $(free -h | awk '/Mem:/ {print $2}')"; echo "disk:"; lsblk; echo "ip: $(hostname -I)"; echo "date and time: $(date)"; }>passport.txt
+     cat passport.txt 
+     df -h>>pasport.txt
+     uptime>>passport.txt 
+     ps aux>>passport.txt
+    history -a
+   cp ~/bash_history ~/final_fm/history.txt
+     cp ~/.bash_history ~/final_fm/history.txt
+     ls -l ~/final_fm/
+     cat passport.txt 
+    cat passport.txt
+     clear
+    cat passport.txt 
+    clear
+    mkdir ~/final_fm/
+    mkdir ~/final_fm
+    cd ~/final_fm/
+    ls ~/final_fm/
+   cat passport.txt 
+     history -a
+    history > ~/final_fm/history.txt
