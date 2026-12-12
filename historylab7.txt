@@ -1,0 +1,129 @@
+    1  sudo apt update
+    2  sudo apt install --reinstall gnome-terminal
+    3  clear
+    4  subo reboot
+    5  sudo reboot
+    6  gnome-terminal
+    7  echo $?
+    8  df -h
+    9  dconf reset -f /org/gnome/terminal/
+   10  systemctl --user restart dbus
+   11  clear
+   12  gnome --terminal --verbose
+   13  gnome-terminal --verbose
+   14  sudo apt install --reinstall gnome-terminal gnome-terminal-data -y
+   15  systemctl --user restart dbus.service
+   16  sudo reboot
+   17  mkdir -p ~/final_fm
+   18  cd ~/final_fm
+   19  touch passport.txt
+   20  echo "god: $(whoami)"
+   21  echo "whitecrown: $(hostname)"
+   22  echo "oc"$(grap pretty_name /etc/os-release)"
+   23  echo "oc:$(grap pretty_name /etc/os-release)"
+   24  echo "oc:$(grap pretty_name /etc/os-release)"
+   25  echo "
+   26  clear
+   27  cd
+   28  clear
+   29  { echo "user: $(whoami)"; echo "PCname: $(hostname)"; echo "oc:$(grep pretty_name /etc/os-release)"; echo "yadro: $(uname -r)"; echo "Cpu: $(nproc)"; echo "ram: $(free -h | awk '/Mem:/ {print $2}')"; echo "disk:"; lsblk; echo "ip: $(hostname -I)"; echo "date and time: $(date)"; }>passport.txt
+   30  cat passport.txt 
+   31  df -h>>pasport.txt
+   32  uptime>>passport.txt 
+   33  ps aux>>passport.txt
+   34  history -a
+   35  cp ~/bash_history ~/final_fm/history.txt
+   36  cp ~/.bash_history ~/final_fm/history.txt
+   37  ls -l ~/final_fm/
+   38  cat passport.txt 
+   39  cat passport.txt
+   40  clear
+   41  cat passport.txt 
+   42  clear
+   43  mkdir ~/final_fm/
+   44  mkdir ~/final_fm
+   45  cd ~/final_fm/
+   46  ls ~/final_fm/
+   47  cat passport.txt 
+   48  history -a
+   49  sudo usermod -ag vboxsf vboxuser
+   50  sudo cp ~/final_fm/history.txt c:/labs/
+   51  sudo cp ~/final_fm/history.txt c:/media/labs/
+   52  sudo cp ~/final_fm/history.txt /media/labs/
+   53  sudo apt install virtualbox-guest-uttils -y
+   54  sudo reboot
+   55  sudo usermod -aG vboxsf vboxuser
+   56  sudo apt update
+   57  sudo usermod -aG vboxsf vboxuser
+   58  sudo apt install virtualbox-guest-uttils -y
+   59  sudo apt-cache search virtualbox-guest
+   60  sudo apt install virtualbox-guest-uttils -y
+   61  clear
+   62  ps aux
+   63  pstree
+   64  ps -eo pid,comm, $cpu --sort=-%cpu|head -n 6
+   65  ps -e -o pid,nlwp,comm --sort=-nlwp |head -3
+   66  top
+   67  sudo apt install lsof -y
+   68  lsof -u $user
+   69  free -h
+   70  df -h
+   71  cat /proc/cpuinfo 
+   72  lsmod
+   73  history>historylab6.txt
+   74  clear
+   75  sudo groupadd g2_1
+   76  sudo useradd -m -g g2_1 a
+   77  id a
+   78  getent group 2_1
+   79  sudo groupadd g2_1
+   80  sudo clear
+   81  ssudo group addg2_1
+   82  sudo group addg2_1
+   83  sudo groupaddg 2_1
+   84  sudo groupadd 2_1
+   85  clear
+   86  sudo passwd a
+   87  sudo apt install gnome-system-tools -y
+   88  user-admin
+   89  users-admin
+   90  clear
+   91  sudo groupadd g2_2
+   92  sudo useradd -m -g g2_2 b
+   93  sudo passwb b
+   94  sudo passwd b
+   95  sudo mkdir /home/a/catalog_a
+   96  sudo mkdir /home/b/catalog_b
+   97  sudo touch /home/a/catalog_a/file_a.txt
+   98  sudo touch /home/b/catalog_b/file_b.txt
+   99  sudo chown -r a:g2_1 /home/a/catalog_a
+  100  sudo chown -R a:g2_1 /home/a/catalog_a
+  101  sudo chown -R b:g2_2 /home/a/catalog_b
+  102  sudo chown -R b:g2_2 /home/b/catalog_b
+  103  sudo chmod 640 /home/b/catalog_b/file_b.txt
+  104  sudo chmod 750 /home/a/catalog_a
+  105  sudo chmod 750 /home/b/catalog_b
+  106  umask 027
+  107  umask
+  108  sudo chmod 1777 /home/a/catalog_a
+  109  ls -id /home/a/catalog_a
+  110  ls -Id /home/a/catalog_a
+  111  sudo chmod 755 /home/a
+  112  sudo chmod 755 /home/b
+  113  sudo ls -Id /home/a/catalog_a
+  114  sudo ls -Id /home/b/catalog_b
+  115  ls -Id /home/a/catalog_a
+  116  sudo ls -Id /home/a/catalog_a
+  117  stat -c "%A %a %U %G %n" /home/a/catalog_a
+  118  clear
+  119  sudo -u a cp /home/a/catalog_a/file_a.txt  /home/a/catalog_a/a_copy.txt
+  120  sudo -u b cp /home/a/catalog_a/file_a.txt  /home/a/catalog_a/a_copy.txt
+  121  cleare
+  122  clear
+  123  sudo cp /bin/ls /home//catalog_b/ls_sgid
+  124  sudo cp /bin/ls /home/b/catalog_b/ls_sgid
+  125  sudo chown b:g2_2 /home/b/catalog_b/ls_sgid
+  126  sudo chmod 2755 /home/b/catalog_b/ls_sgid
+  127  ls -l /home/b/catalog_b/ls_sgid
+  128  sudo ls -l /home/b/catalog_b/ls_sgid
+  129  history>historylab7.txt
